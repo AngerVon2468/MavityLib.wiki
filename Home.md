@@ -77,7 +77,7 @@ Now for actually adding the dependencies.
 >
 ># Do NOT use the sources jar. The default jar should deobfuscate properly.
 >mavity_lib_version_curseforge=5336764
->mavity_lib_version_modrinth=1.0.1
+>mavity_lib_version_modrinth=1.0.4
 > </code></pre>
 > (Also keeping in mind the values here will be the latest versions)
 
