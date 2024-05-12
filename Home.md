@@ -21,7 +21,7 @@ Mavity Lib is a collection of code for modding without large amounts of setup.
 > ``` 
 > To use Modrinth Maven: <br>
 > <b>In your <code>repositories</code> block:</b> <br>
-> <pre><code> maven { url = "https://api.modrinth.com/maven" }
+> <pre><code>  maven { url = "https://api.modrinth.com/maven" }
 > </pre></code>
 > <b> No matter which maven you use, also add the following to your <code>repositories</code> block: </b> <br>
 > <pre><code>  maven { url = "https://api.modrinth.com/maven" }
