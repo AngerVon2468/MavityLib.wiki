@@ -79,5 +79,6 @@ Now for actually adding the dependencies.
 >mavity_lib_version_curseforge=5336764
 >mavity_lib_version_modrinth=1.0.1
 > </code></pre>
+> (Also keeping in mind the values here will be the latest versions)
 
 Now you should be all ready to go on using Mavity Lib!
