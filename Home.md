@@ -2,7 +2,7 @@ Mavity Lib
 =
 Mavity Lib is a collection of code for modding without large amounts of setup.
 
-### Depending on Mavity Lib
+## Depending on Mavity Lib
 > To depend on Mavity Lib, use either cursemaven or modrinth maven. <br>
 > <br>
 > To use cursemaven: <br>
