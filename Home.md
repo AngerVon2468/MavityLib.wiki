@@ -80,5 +80,8 @@ Now for actually adding the dependencies.
 >mavity_lib_version_modrinth=1.0.6
 > </code></pre>
 > (Also keeping in mind the values here will be the latest versions)
+> But you can find all versions at either: <br>
+> https://www.curseforge.com/minecraft/mc-mods/mavity-lib/files/all?page=1&pageSize=20 <br>
+> or https://modrinth.com/mod/mavity-lib/versions
 
 Now you should be all ready to go on using Mavity Lib!
