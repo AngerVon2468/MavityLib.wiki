@@ -67,6 +67,7 @@ Now for actually adding the dependencies.
 > </code></pre>
 > <b> And finally, in your <code>gradle.properties</code>: </b> <br>
 > <pre><code>mod_menu_version=7.0.1
+>mod_menu_version=7.0.1
 >trinkets_version=3.7.1
 >pehkui_version=3.8.0
 >midnightlib_version=1.4.1-fabric
@@ -76,8 +77,8 @@ Now for actually adding the dependencies.
 >main_menu_credits_version=1.1.2
 >
 ># Do NOT use the sources jar. The default jar should deobfuscate properly.
->mavity_lib_version_curseforge=5363170
->mavity_lib_version_modrinth=4.2.0
+>mavity_lib_version_curseforge=5393847
+>mavity_lib_version_modrinth=5.0.1
 > </code></pre>
 > (Also keeping in mind the values here will be the latest versions)
 > But you can find all versions at either: <br>
