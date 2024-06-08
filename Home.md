@@ -77,8 +77,8 @@ Now for actually adding the dependencies.
 >main_menu_credits_version=1.1.2
 >
 ># Do NOT use the sources jar. The default jar should deobfuscate properly.
->mavity_lib_version_curseforge=5393847
->mavity_lib_version_modrinth=5.0.1
+>mavity_lib_version_curseforge=5407783
+>mavity_lib_version_modrinth=5.0.2
 > </code></pre>
 > (Also keeping in mind the values here will be the latest versions)
 > But you can find all versions at either: <br>
